@@ -1,57 +1,49 @@
-## Olá, eu sou o Fernando Júnio 👋
+<div align="center">
 
-🎓 Atualmente cursando **Gestão em Técnico de Informática**
+<img src="./assets/neural-interface.svg" width="100%" alt="Fernando Junio — Gestão da Tecnologia da Informação">
 
-💻 Apaixonado por **tecnologia**, **desenvolvimento de software** e **resolver problemas com código**
+[LinkedIn](https://www.linkedin.com/in/fernando-junio/) · [Repositórios](https://github.com/FJdeAssis?tab=repositories)
 
-🌱 No momento estou focado em aprender mais sobre:
-
-- 🔸 **Front-End**: HTML, CSS, JavaScript e frameworks modernos
-- 🔸 **Back-End**: PHP e Mysql
-- 🔸 **Banco de Dados**: Modelagem e SQL (MySQL)
-- 🔸 **Versionamento de Código**: Git & GitHub
-- 🔸 **Boas Práticas de Programação** e **Banco de Dados**
-
-🚀 Meus objetivos atuais:
-
-- Concluir minha graduação com excelência 🎯
-- Contribuir para projetos open source 🧑‍💻
-- Melhorar minhas habilidades de **Full Stack Developer** ⚡
-
----
-
-## 📊 Minhas Estatísticas no GitHub:
-![Fernando's GitHub stats - Light](https://github-readme-stats.vercel.app/api?username=FJdeAssis&show_icons=true&theme=default#gh-light-mode-only)  
-
----
-
-## 🛠️ Tecnologias que estou aprendendo:
-
-<div style="display: inline_block"><br>
-  <img align="center" alt="Fernando-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Fernando-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Fernando-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Fernando-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Fernando-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="Fernando-MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
 </div>
 
 ---
 
-## 📱 Contatos:
+### 01 / PERFIL PROFISSIONAL
 
-<div> 
-  <a href="https://instagram.com/fjuniodeassis" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
-  </a>
-  <a href="mailto:fjuniodeassis@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-  </a>
-  <a href="https://www.linkedin.com/in/fernando-junio/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-  </a>  
+Formado em Gestão da Tecnologia da Informação, com interesse em suporte técnico, infraestrutura e desenvolvimento de sistemas. Busco oportunidades para aplicar meus conhecimentos, resolver problemas e evoluir profissionalmente.
+
+### 02 / TECHNOLOGY STACK
+
+<div align="center">
+
+| Desenvolvimento | Dados | Infraestrutura e ferramentas |
+| :---: | :---: | :---: |
+| Java · Kotlin · Python | SQL · MySQL | Git · GitHub |
+| HTML · CSS · JavaScript · PHP | Modelagem de dados | Windows · Android |
+
 </div>
+
+Tecnologias que estudo e utilizo em projetos de aprendizado.
+
+### 03 / ATIVIDADE
+
+<div align="center">
+
+<img width="48%" alt="Estatísticas públicas do GitHub" src="https://github-readme-stats.vercel.app/api?username=FJdeAssis&amp;show_icons=true&amp;bg_color=090b0e&amp;title_color=d4af37&amp;text_color=e8dfcc&amp;icon_color=d4af37&amp;border_color=65502a">
+<img width="48%" alt="Linguagens dos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FJdeAssis&amp;layout=compact&amp;bg_color=090b0e&amp;title_color=d4af37&amp;text_color=e8dfcc&amp;border_color=65502a">
+
+</div>
+
+### 04 / PROJETOS
+
+[Explore meus repositórios públicos](https://github.com/FJdeAssis?tab=repositories).
 
 ---
 
-> 💡 *"Sempre buscando aprender algo novo e evoluir como desenvolvedor!"*
+<div align="center">
+
+**TECNOLOGIA · APRENDIZADO CONTÍNUO · EVOLUÇÃO**
+
+[LinkedIn](https://www.linkedin.com/in/fernando-junio/)
+
+</div>
