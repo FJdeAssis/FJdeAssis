@@ -1,0 +1,65 @@
+{
+  "username": "FJdeAssis",
+  "rows": [
+    [
+      "host"
+    ],
+    [
+      "kv",
+      "Nome",
+      "Fernando Junio"
+    ],
+    [
+      "kv",
+      "Formação",
+      "Gestão da Tecnologia da Informação"
+    ],
+    [
+      "kv",
+      "Foco",
+      "Suporte de TI e infraestrutura"
+    ],
+    [
+      "gap"
+    ],
+    [
+      "sec",
+      "Tecnologias em estudo"
+    ],
+    [
+      "kv",
+      "Linguagens",
+      "Java, Kotlin, Python, PHP"
+    ],
+    [
+      "kv",
+      "Web",
+      "HTML, CSS, JavaScript"
+    ],
+    [
+      "kv",
+      "Dados",
+      "SQL, MySQL"
+    ],
+    [
+      "kv",
+      "Ferramentas",
+      "Git, GitHub, Windows, Android"
+    ],
+    [
+      "gap"
+    ],
+    [
+      "sec",
+      "Objetivos"
+    ],
+    [
+      "bul",
+      "Aprendizado contínuo e soluções tecnológicas"
+    ],
+    [
+      "bul",
+      "Aberto a oportunidades profissionais"
+    ]
+  ]
+}
